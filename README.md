@@ -20,7 +20,7 @@ DACON 6월 대회
 
 ## 3. 기술 스택
 
-![Python](https://img.shields.io/badge/Python-34465A?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-34465A?style=flat-square) ![Qwen2.5-VL](https://img.shields.io/badge/Qwen2.5--VL-34465A?style=flat-square)
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" height="28" alt=""> **Python** <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PyTorch-Dark.svg" height="28" alt=""> **PyTorch** <img src="https://cdn.simpleicons.org/qwen" height="28" alt=""> **Qwen2.5-VL**
 
 ## 4. WBS
 
